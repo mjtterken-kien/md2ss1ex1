@@ -1,0 +1,7 @@
+CREATE TABLE MonHoc (
+    MaMon VARCHAR(10) PRIMARY KEY,
+    TenMon VARCHAR(100) NOT NULL,
+    SoTinChi INT,
+    SoTiet INT,
+    MoTa VARCHAR(255)
+);
